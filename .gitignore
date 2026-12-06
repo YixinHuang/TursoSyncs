@@ -1,0 +1,26 @@
+# SQLite data files are runtime state, not source
+data/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# files the Turso sync engine and winddata_sync.py keep next to a database
+*.db-info
+*.db-changes
+*.db-wal-revert
+*.db.syncstate.json
+*.db.before-first-sync.bak
+*.db.sync-new-rows.json
+
+# macOS
+.DS_Store
+
+# env
+.env
+.evn.example
+
+# Python
+.venv/
+__pycache__/

@@ -1,0 +1,9 @@
+[project]
+name = "tursosyncs"
+version = "0.1.0"
+description = "Sync the local winddata snapshot database with Turso Cloud"
+requires-python = ">=3.10"
+dependencies = [
+    "pyturso>=0.8.4",
+    "python-dotenv>=1.0",
+]
